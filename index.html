@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transformative Banking Leadership 2045 | Bpk. Ir. H. Purboyo Sinugroho, MM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:   #0A0F1E;
+  --navy2:  #0F1A35;
+  --navy3:  #1A2F5E;
+  --cyan:   #00D4FF;
+  --cyan2:  #0891B2;
+  --teal:   #00E5CC;
+  --gold:   #FFB800;
+  --purple: #7B5EA7;
+  --white:  #FFFFFF;
+  --gray:   #A0AEC0;
+  --gray2:  #64748B;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--navy);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--cyan); border-radius: 3px; }
+
+/* ── GRID BACKGROUND ── */
+.grid-bg {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(0,212,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,212,255,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(10,15,30,0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,212,255,0.15);
+  padding: 0 2rem;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+}
+.nav-logo span { display: block; color: var(--gold); font-size: 0.65rem; }
+.nav-links { display: flex; gap: 1.5rem; list-style: none; }
+.nav-links a {
+  color: var(--gray);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--cyan); }
+.nav-menu-btn {
+  display: none;
+  background: none; border: 1px solid var(--cyan2); color: var(--cyan);
+  padding: 6px 12px; font-size: 0.75rem; cursor: pointer; border-radius: 4px;
+}
+
+/* ── HERO ── */
+#hero {
+  position: relative; z-index: 1;
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  padding: 100px 6vw 60px;
+  overflow: hidden;
+}
+.hero-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+.orb1 { width: 600px; height: 600px; background: rgba(0,212,255,0.07); right: -100px; top: -100px; }
+.orb2 { width: 400px; height: 400px; background: rgba(123,94,167,0.08); right: 200px; bottom: 50px; }
+.orb3 { width: 300px; height: 300px; background: rgba(255,184,0,0.06); left: 10%; bottom: 10%; }
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(0,212,255,0.1);
+  border: 1px solid rgba(0,212,255,0.3);
+  border-radius: 100px;
+  padding: 6px 16px;
+  font-size: 0.7rem;
+  font-family: 'Space Mono', monospace;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  margin-bottom: 2rem;
+  animation: fadeUp 0.6s ease both;
+}
+.hero-badge::before {
+  content: '';
+  width: 6px; height: 6px;
+  background: var(--cyan);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.4;transform:scale(0.8)} }
+
+h1.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+  max-width: 800px;
+  animation: fadeUp 0.7s 0.1s ease both;
+}
+h1.hero-title em { font-style: normal; color: var(--cyan); }
+h1.hero-title .gold { color: var(--gold); }
+
+.hero-sub {
+  margin-top: 1.5rem;
+  font-size: 1.05rem;
+  color: var(--gray);
+  max-width: 560px;
+  line-height: 1.75;
+  animation: fadeUp 0.7s 0.2s ease both;
+}
+
+.hero-chips {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  margin-top: 2rem;
+  animation: fadeUp 0.7s 0.3s ease both;
+}
+.chip {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 100px;
+  padding: 5px 14px;
+  font-size: 0.72rem;
+  color: var(--gray);
+  letter-spacing: 0.05em;
+}
+.chip.c { border-color: rgba(0,212,255,0.4); color: var(--cyan); }
+.chip.g { border-color: rgba(255,184,0,0.4); color: var(--gold); }
+.chip.p { border-color: rgba(123,94,167,0.4); color: #a78bfa; }
+
+.hero-author {
+  margin-top: 2.5rem;
+  padding: 1.2rem 1.6rem;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-left: 3px solid var(--gold);
+  border-radius: 8px;
+  max-width: 480px;
+  animation: fadeUp 0.7s 0.4s ease both;
+}
+.hero-author .label { font-size: 0.65rem; color: var(--gray2); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px; }
+.hero-author .name { font-family: 'Playfair Display', serif; font-size: 1.15rem; color: var(--gold); font-weight: 700; }
+.hero-author .role { font-size: 0.8rem; color: var(--gray); margin-top: 2px; }
+
+.hero-cta {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  margin-top: 2.5rem;
+  animation: fadeUp 0.7s 0.5s ease both;
+}
+.btn-primary {
+  background: var(--cyan);
+  color: var(--navy);
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-primary:hover { background: #33ddff; transform: translateY(-2px); }
+.btn-outline {
+  border: 1px solid var(--cyan2);
+  color: var(--cyan);
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.btn-outline:hover { background: rgba(0,212,255,0.08); transform: translateY(-2px); }
+
+.hero-scroll {
+  position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: var(--gray2); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase;
+  animation: float 3s ease-in-out infinite;
+}
+.scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--cyan2), transparent); }
+@keyframes float { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+
+/* ── STATS BAR ── */
+.stats-bar {
+  position: relative; z-index: 1;
+  background: var(--navy2);
+  border-top: 1px solid rgba(0,212,255,0.1);
+  border-bottom: 1px solid rgba(0,212,255,0.1);
+  padding: 2rem 6vw;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.stat { text-align: center; }
+.stat-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-num.c { color: var(--cyan); }
+.stat-num.g { color: var(--gold); }
+.stat-num.t { color: var(--teal); }
+.stat-num.p { color: #a78bfa; }
+.stat-label { font-size: 0.72rem; color: var(--gray); letter-spacing: 0.06em; }
+
+/* ── SECTIONS ── */
+section {
+  position: relative; z-index: 1;
+  padding: 5rem 6vw;
+}
+section:nth-child(even) { background: rgba(15,26,53,0.5); }
+
+.section-header { margin-bottom: 3rem; }
+.section-tag {
+  display: inline-block;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--cyan);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--cyan2);
+  padding-bottom: 4px;
+}
+.section-tag.gold { color: var(--gold); border-bottom-color: var(--gold); }
+.section-tag.purple { color: #a78bfa; border-bottom-color: var(--purple); }
+
+h2.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--white);
+}
+h2.section-title em { font-style: normal; color: var(--cyan); }
+
+.section-desc {
+  margin-top: 1rem;
+  color: var(--gray);
+  max-width: 600px;
+  font-size: 0.95rem;
+}
+
+/* ── SLIDE CARDS ── */
+.slides-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+.slide-card {
+  background: var(--navy2);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+.slide-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+.slide-card:hover { border-color: rgba(0,212,255,0.3); transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+.slide-card:hover::before { transform: scaleX(1); }
+
+.slide-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  letter-spacing: 0.12em;
+  margin-bottom: 0.75rem;
+}
+.slide-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+.slide-card .tagline {
+  font-size: 0.78rem;
+  color: var(--cyan);
+  font-style: italic;
+  margin-bottom: 0.75rem;
+}
+.slide-card p {
+  font-size: 0.82rem;
+  color: var(--gray);
+  line-height: 1.65;
+}
+.slide-card .framework {
+  margin-top: 1rem;
+  padding: 0.7rem 0.9rem;
+  background: rgba(0,212,255,0.06);
+  border-left: 2px solid var(--cyan);
+  border-radius: 0 4px 4px 0;
+  font-size: 0.75rem;
+  color: var(--gray);
+}
+.slide-card .framework strong { color: var(--cyan); display: block; font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 3px; }
+
+.card-accent-c { border-left: 3px solid var(--cyan); }
+.card-accent-g { border-left: 3px solid var(--gold); }
+.card-accent-t { border-left: 3px solid var(--teal); }
+.card-accent-p { border-left: 3px solid var(--purple); }
+
+/* ── PILLARS (7 PILAR) ── */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+.pillar-card {
+  background: var(--navy2);
+  border-radius: 10px;
+  padding: 1.4rem;
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: all 0.3s;
+}
+.pillar-card:hover { border-color: rgba(255,184,0,0.25); transform: translateY(-3px); }
+.pillar-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px;
+  background: rgba(255,184,0,0.1);
+  border: 1px solid rgba(255,184,0,0.3);
+  border-radius: 8px;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+.pillar-card h3 { font-size: 0.92rem; font-weight: 600; color: var(--white); margin-bottom: 0.4rem; }
+.pillar-card p { font-size: 0.78rem; color: var(--gray); }
+.pillar-result {
+  margin-top: 0.75rem;
+  font-size: 0.72rem;
+  color: var(--teal);
+  font-family: 'Space Mono', monospace;
+}
+
+/* ── BLUEPRINT 2045 ── */
+.blueprint-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.blueprint-pillars {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.bp-pillar {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1rem 1.2rem;
+  background: rgba(15,26,53,0.7);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+.bp-pillar:hover { border-color: rgba(0,212,255,0.2); }
+.bp-icon {
+  width: 36px; height: 36px; flex-shrink: 0;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+}
+.bp-pillar h4 { font-size: 0.88rem; font-weight: 600; color: var(--white); margin-bottom: 3px; }
+.bp-pillar p { font-size: 0.75rem; color: var(--gray); }
+
+.blueprint-formula {
+  background: var(--navy2);
+  border: 1px solid rgba(255,184,0,0.3);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+.formula-label { font-size: 0.68rem; color: var(--gray2); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 1.5rem; }
+.formula {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--gold);
+  line-height: 2;
+  padding: 1.5rem;
+  background: rgba(255,184,0,0.05);
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+.formula span { color: var(--cyan); }
+.scenario-list { text-align: left; }
+.scenario {
+  padding: 0.8rem 1rem;
+  border-left: 2px solid var(--cyan);
+  margin-bottom: 0.75rem;
+  background: rgba(0,212,255,0.04);
+  border-radius: 0 6px 6px 0;
+}
+.scenario h5 { font-size: 0.8rem; color: var(--cyan); margin-bottom: 3px; }
+.scenario p { font-size: 0.75rem; color: var(--gray); }
+
+/* ── PSYCHOLOGICAL FOUNDATION ── */
+.psych-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.psych-card {
+  padding: 1.5rem;
+  background: rgba(123,94,167,0.08);
+  border: 1px solid rgba(123,94,167,0.2);
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+.psych-card:hover { border-color: rgba(123,94,167,0.5); transform: translateY(-3px); }
+.psych-card .p-icon { font-size: 1.8rem; margin-bottom: 0.75rem; }
+.psych-card h3 { font-size: 0.9rem; font-weight: 600; color: #c4b5fd; margin-bottom: 0.4rem; }
+.psych-card p { font-size: 0.78rem; color: var(--gray); }
+.psych-card .ref { margin-top: 0.6rem; font-size: 0.68rem; color: var(--gray2); font-style: italic; }
+
+/* ── CCE ── */
+.cce-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.cce-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.cce-card::after {
+  content: attr(data-letter);
+  position: absolute;
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem;
+  font-weight: 900;
+  opacity: 0.04;
+  top: -10px; right: 10px;
+  line-height: 1;
+  pointer-events: none;
+}
+.cce-c1 { background: rgba(0,212,255,0.07); border: 1px solid rgba(0,212,255,0.2); }
+.cce-c2 { background: rgba(255,184,0,0.07); border: 1px solid rgba(255,184,0,0.2); }
+.cce-e { background: rgba(123,94,167,0.07); border: 1px solid rgba(123,94,167,0.2); }
+.cce-letter {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+.cce-c1 .cce-letter { color: var(--cyan); }
+.cce-c2 .cce-letter { color: var(--gold); }
+.cce-e .cce-letter { color: #a78bfa; }
+.cce-word { font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gray); margin-bottom: 1rem; }
+.cce-card h3 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.5rem; }
+.cce-card p { font-size: 0.78rem; color: var(--gray); line-height: 1.6; }
+.cce-items { margin-top: 1rem; text-align: left; display: flex; flex-direction: column; gap: 0.4rem; }
+.cce-item { display: flex; gap: 8px; align-items: flex-start; font-size: 0.75rem; color: var(--gray); }
+.cce-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; margin-top: 7px; }
+.cce-c1 .cce-dot { background: var(--cyan); }
+.cce-c2 .cce-dot { background: var(--gold); }
+.cce-e .cce-dot { background: #a78bfa; }
+
+/* ── KPI METRICS ── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+.kpi-card {
+  background: var(--navy2);
+  border-radius: 10px;
+  padding: 1.4rem;
+  border-top: 3px solid var(--cyan);
+  text-align: center;
+}
+.kpi-card.gold-t { border-top-color: var(--gold); }
+.kpi-card.teal-t { border-top-color: var(--teal); }
+.kpi-value {
+  font-family: 'Space Mono', monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.kpi-card .kpi-value { color: var(--cyan); }
+.kpi-card.gold-t .kpi-value { color: var(--gold); }
+.kpi-card.teal-t .kpi-value { color: var(--teal); }
+.kpi-label { font-size: 0.75rem; color: var(--gray); }
+.kpi-sub { font-size: 0.7rem; color: var(--gray2); margin-top: 4px; font-style: italic; }
+
+/* ── RISK PILLARS ── */
+.risk-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.risk-card {
+  background: var(--navy2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.risk-header {
+  padding: 1rem 1.4rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+}
+.risk-body { padding: 1.2rem 1.4rem; }
+.risk-item {
+  display: flex; gap: 8px; align-items: flex-start;
+  margin-bottom: 0.65rem;
+  font-size: 0.78rem;
+  color: var(--gray);
+}
+.risk-dot { width: 4px; height: 4px; border-radius: 50%; flex-shrink: 0; margin-top: 8px; }
+
+/* ── TALENT CARDS ── */
+.talent-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+.talent-card {
+  background: var(--navy2);
+  border-radius: 10px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: all 0.3s;
+}
+.talent-card:hover { transform: translateY(-3px); }
+.talent-emoji { font-size: 2rem; margin-bottom: 0.75rem; }
+.talent-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.3rem; }
+.talent-card .desc { font-size: 0.78rem; color: var(--gray); margin-bottom: 0.75rem; }
+.drive-box {
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.74rem;
+}
+.drive-box .drive-label { font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; margin-bottom: 3px; }
+
+/* ── AI SECTION ── */
+.ai-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.ai-maturity {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.ai-level {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1.1rem 1.3rem;
+  background: rgba(0,212,255,0.05);
+  border: 1px solid rgba(0,212,255,0.15);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+.ai-level:hover { border-color: rgba(0,212,255,0.4); }
+.ai-level-num {
+  width: 32px; height: 32px; flex-shrink: 0;
+  background: var(--cyan);
+  color: var(--navy);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.ai-level h4 { font-size: 0.85rem; font-weight: 600; color: var(--white); margin-bottom: 3px; }
+.ai-level p { font-size: 0.75rem; color: var(--gray); }
+
+.ai-governance { display: flex; flex-direction: column; gap: 1rem; }
+.gov-card {
+  padding: 1.2rem;
+  border-radius: 8px;
+  background: rgba(255,184,0,0.05);
+  border: 1px solid rgba(255,184,0,0.15);
+}
+.gov-card h4 { font-size: 0.85rem; color: var(--gold); font-weight: 600; margin-bottom: 4px; }
+.gov-card p { font-size: 0.75rem; color: var(--gray); }
+
+/* ── QUOTE ── */
+.quote-section {
+  background: var(--navy2) !important;
+  text-align: center;
+  padding: 5rem 10vw !important;
+}
+blockquote {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+  font-style: italic;
+  color: var(--white);
+  line-height: 1.5;
+  position: relative;
+  padding: 0 2rem;
+}
+blockquote::before {
+  content: '"';
+  position: absolute;
+  left: -20px; top: -20px;
+  font-size: 5rem;
+  color: var(--cyan);
+  opacity: 0.3;
+  line-height: 1;
+}
+.quote-attr {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--gold);
+  letter-spacing: 0.08em;
+}
+
+/* ── ACTION PLAN ── */
+.action-timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+.action-timeline::before {
+  content: '';
+  position: absolute; left: 6px; top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--cyan), var(--purple), var(--gold));
+}
+.action-item {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 2rem;
+}
+.action-dot {
+  position: absolute; left: -1.6rem; top: 4px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 2px solid var(--cyan);
+}
+.action-period {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+  margin-bottom: 4px;
+}
+.action-item h4 { font-size: 0.92rem; font-weight: 600; margin-bottom: 0.4rem; }
+.action-item p { font-size: 0.8rem; color: var(--gray); }
+.action-items-list {
+  margin-top: 0.5rem;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.action-bullet {
+  display: flex; gap: 8px; font-size: 0.76rem; color: var(--gray);
+}
+.action-bullet::before { content: '→'; color: var(--cyan); flex-shrink: 0; }
+
+/* ── REFERENCES ── */
+.ref-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.ref-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  transition: all 0.2s;
+}
+.ref-card:hover { border-color: rgba(0,212,255,0.2); }
+.ref-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+.ref-card h4 { font-size: 0.8rem; color: var(--white); margin-bottom: 4px; line-height: 1.4; }
+.ref-card p { font-size: 0.72rem; color: var(--gray); }
+.ref-tag { display: inline-block; font-size: 0.62rem; background: rgba(0,212,255,0.1); color: var(--cyan); padding: 2px 8px; border-radius: 100px; margin-top: 6px; }
+
+/* ── FOOTER ── */
+footer {
+  position: relative; z-index: 1;
+  background: var(--navy2);
+  border-top: 1px solid rgba(0,212,255,0.1);
+  padding: 3rem 6vw 2rem;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  margin-bottom: 2rem;
+}
+.footer-brand .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.footer-brand .sub { font-size: 0.75rem; color: var(--gray); max-width: 260px; line-height: 1.6; }
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.footer-col h5 { font-size: 0.72rem; color: var(--cyan); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; }
+.footer-col a {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--gray);
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+.footer-col a:hover { color: var(--white); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+}
+.footer-bottom p { font-size: 0.72rem; color: var(--gray2); }
+.footer-bottom .author { font-family: 'Space Mono', monospace; font-size: 0.68rem; color: var(--gold); }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── TABS ── */
+.tabs { display: flex; gap: 0; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 2rem; overflow-x: auto; }
+.tab-btn {
+  background: none; border: none; cursor: pointer;
+  padding: 0.7rem 1.4rem;
+  font-size: 0.78rem;
+  color: var(--gray);
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.tab-btn:hover { color: var(--white); }
+.tab-btn.active { color: var(--cyan); border-bottom-color: var(--cyan); }
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* ── BACK TO TOP ── */
+#btt {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 99;
+  background: var(--cyan);
+  color: var(--navy);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; border: none;
+  font-size: 1rem;
+  opacity: 0; transition: all 0.3s;
+  box-shadow: 0 4px 20px rgba(0,212,255,0.3);
+}
+#btt.show { opacity: 1; }
+#btt:hover { background: #33ddff; transform: scale(1.1); }
+
+/* ── HIGHLIGHT BOX ── */
+.highlight-box {
+  background: rgba(0,212,255,0.05);
+  border: 1px solid rgba(0,212,255,0.2);
+  border-left: 3px solid var(--cyan);
+  border-radius: 0 8px 8px 0;
+  padding: 1.2rem 1.4rem;
+  margin: 1.5rem 0;
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.7;
+}
+.highlight-box strong { color: var(--cyan); }
+.highlight-box.gold { border-left-color: var(--gold); background: rgba(255,184,0,0.05); border-color: rgba(255,184,0,0.2); }
+.highlight-box.gold strong { color: var(--gold); }
+.highlight-box.purple { border-left-color: var(--purple); background: rgba(123,94,167,0.05); border-color: rgba(123,94,167,0.2); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-menu-btn { display: block; }
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .slides-grid { grid-template-columns: 1fr; }
+  .blueprint-grid, .ai-grid { grid-template-columns: 1fr; }
+  .cce-grid, .kpi-grid, .risk-grid { grid-template-columns: 1fr; }
+  .talent-grid { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .footer-links { grid-template-columns: 1fr 1fr; }
+  .footer-bottom { flex-direction: column; }
+  nav { padding: 0 1.2rem; }
+  section { padding: 3.5rem 5vw; }
+}
+</style>
+</head>
+<body>
+
+<div class="grid-bg"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    TRANSFORMATIVE BANKING<br>
+    <span>LEADERSHIP 2045</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#slides">15 Slide</a></li>
+    <li><a href="#pilar">7 Pilar</a></li>
+    <li><a href="#psikologi">Psikologi</a></li>
+    <li><a href="#cce">CCE</a></li>
+    <li><a href="#ai">AI & Digital</a></li>
+    <li><a href="#blueprint">Blueprint 2045</a></li>
+    <li><a href="#referensi">Referensi</a></li>
+  </ul>
+  <button class="nav-menu-btn" onclick="toggleMenu()">☰ Menu</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-orb orb1"></div>
+  <div class="hero-orb orb2"></div>
+  <div class="hero-orb orb3"></div>
+
+  <div class="hero-badge">TRANSFORMATIVE BANKING LEADERSHIP · 2045</div>
+
+  <h1 class="hero-title">
+    Kepemimpinan Perbankan<br>
+    <em>Indonesia</em> Menuju<br>
+    <span class="gold">Indonesia Emas 2045</span>
+  </h1>
+
+  <p class="hero-sub">
+    Framework komprehensif ekosistem bisnis perbankan, leadership berbasis psikologi, manajemen risiko, digitalisasi AI, dan strategi pertumbuhan berkelanjutan untuk pemimpin bank Indonesia.
+  </p>
+
+  <div class="hero-chips">
+    <span class="chip c">Ecosystem Banking</span>
+    <span class="chip c">KYC / KYE</span>
+    <span class="chip g">Leadership Psikologi</span>
+    <span class="chip g">CCE Framework</span>
+    <span class="chip p">AI & Digitalisasi</span>
+    <span class="chip p">Risk Management</span>
+    <span class="chip">CASA Growth</span>
+    <span class="chip">NPL Control</span>
+    <span class="chip">Indonesia Emas 2045</span>
+  </div>
+
+  <div class="hero-author">
+    <div class="label">Disusun Oleh</div>
+    <div class="name">Bpk. Ir. H. Purboyo Sinugroho, MM</div>
+    <div class="role">Program Pengembangan Kepemimpinan Eksekutif Perbankan Indonesia · 2026</div>
+  </div>
+
+  <div class="hero-cta">
+    <a href="#slides" class="btn-primary">▶ Jelajahi Konten</a>
+    <a href="#blueprint" class="btn-outline">Blueprint 2045 →</a>
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat reveal">
+    <div class="stat-num c">15</div>
+    <div class="stat-label">Modul Slide Inti</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num g">7</div>
+    <div class="stat-label">Pilar Bisnis Strategis</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num t">2045</div>
+    <div class="stat-label">Visi Indonesia Emas</div>
+  </div>
+  <div class="stat reveal">
+    <div class="stat-num p">15+</div>
+    <div class="stat-label">Referensi Akademik</div>
+  </div>
+</div>
+
+<!-- SLIDES SECTION -->
+<section id="slides">
+  <div class="section-header reveal">
+    <div class="section-tag">15 SLIDE INTI</div>
+    <h2 class="section-title">Materi Kepemimpinan<br><em>Transformatif</em></h2>
+    <p class="section-desc">Dari paradigma ekosistem bisnis hingga Grand Blueprint Kepemimpinan 2045 — 15 modul strategis untuk eksekutif perbankan Indonesia.</p>
+  </div>
+
+  <div class="slides-grid">
+    <!-- S1 -->
+    <div class="slide-card card-accent-c reveal">
+      <div class="slide-num">SLIDE 01</div>
+      <h3>Dari Menjual Produk ke Mengorkestrasi Ekosistem</h3>
+      <div class="tagline">Paradigma Baru Strategi Bank</div>
+      <p>Kompetisi bukan lagi antar bank, tapi antar ekosistem. Bank harus bertransformasi dari <em>balance sheet player</em> menjadi <em>marketplace orchestrator</em> dan <em>data aggregator</em>. Pemimpin harus berpikir seperti CEO perusahaan teknologi.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Product Pusher → Solution Provider → Ecosystem Orchestrator
+      </div>
+    </div>
+
+    <!-- S2 -->
+    <div class="slide-card card-accent-g reveal">
+      <div class="slide-num">SLIDE 02</div>
+      <h3>Antara "Tahu Produk" dan "Paham Pasar"</h3>
+      <div class="tagline">Akurasi Tembakan Strategis</div>
+      <p>Product knowledge bukan sekadar hafal fitur, tapi memahami use case di berbagai skenario ekonomi. Target market harus didefinisikan berdasarkan <em>behavioral data</em> dan <em>propensity model</em>, bukan hanya demografi kasar.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        The Golden Circle: Why (Market Need) → How (Feature) → What (Product)
+      </div>
+    </div>
+
+    <!-- S3 -->
+    <div class="slide-card card-accent-t reveal">
+      <div class="slide-num">SLIDE 03</div>
+      <h3>Jaringan Fisik adalah "Volume", Jaringan Pikiran adalah "Nilai"</h3>
+      <div class="tagline">Aset Tersembunyi Pemimpin</div>
+      <p>Net Working berkualitas menghasilkan <em>insight</em> dan peluang kolaborasi. Elite Network menghasilkan volume bisnis hingga 12x lipat dibanding Weak Network. Pemimpin aktif memberi nilai ke jaringannya akan menerima lebih banyak bisnis.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Piramida: Know You → Like You → Trust You & Co-Create
+      </div>
+    </div>
+
+    <!-- S4 -->
+    <div class="slide-card card-accent-p reveal">
+      <div class="slide-num">SLIDE 04</div>
+      <h3>KYC, KYE, dan Know Yourself — 3KY</h3>
+      <div class="tagline">Fondasi Integritas Pemimpin</div>
+      <p>Trinitas kepemimpinan: integritas data nasabah (KYC), integritas tim (KYE), dan integritas pribadi (Know Yourself). Pemimpin yang tidak mengenal dirinya rentan membuat keputusan destruktif di bawah tekanan.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Leadership Integrity Triangle: Know Yourself ↑ | KYC ← → KYE
+      </div>
+    </div>
+
+    <!-- S5 -->
+    <div class="slide-card card-accent-c reveal">
+      <div class="slide-num">SLIDE 05</div>
+      <h3>Antara "Siapa" dan "Bagaimana" Menjangkau</h3>
+      <div class="tagline">Strategi Menembak Sasaran</div>
+      <p>Segmentasi pasar membagi pasar menjadi kelompok homogen. Target market memilih segmen yang dilayani secara spesifik. Tanpa targeting tajam, sumber daya marketing dan operasional terbuang percuma. Data-driven: gunakan AI untuk prediksi segmen paling profitable.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        STP Model: Segmenting → Targeting → Positioning
+      </div>
+    </div>
+
+    <!-- S6 -->
+    <div class="slide-card card-accent-g reveal">
+      <div class="slide-num">SLIDE 06</div>
+      <h3>Menari di Atas Kertas Regulasi dengan Harmoni Proses</h3>
+      <div class="tagline">Efisiensi Berjubah Regulasi</div>
+      <p>Regulasi adalah <em>filter kualitas</em>, bukan rem kecepatan. Bank yang kuat justru efisien di tengah regulasi ketat. CCE (Commitment, Consistency, Endurance) adalah modal psikologis tim untuk menjalankan proses efisien tanpa melanggar aturan.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Compliance-Efficiency Matrix: High Efficiency + High Compliance
+      </div>
+    </div>
+
+    <!-- S7 -->
+    <div class="slide-card card-accent-t reveal">
+      <div class="slide-num">SLIDE 07</div>
+      <h3>Laba di Hari Ini, Risiko di Hari Esok</h3>
+      <div class="tagline">Dialektika Kinerja Portofolio (PL vs NPL)</div>
+      <p>Mengejar PL tinggi tanpa kendali NPL adalah bom waktu. Risk-Adjusted Return adalah ukuran kinerja sejati. Kepemimpinan: menahan diri tidak "serakah" saat pasar boom, dan berani ekspansi saat pasar ragu.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        The Banker's Dilemma Curve: Titik optimal PL vs NPL tolerance
+      </div>
+    </div>
+
+    <!-- S8 -->
+    <div class="slide-card card-accent-p reveal">
+      <div class="slide-num">SLIDE 08</div>
+      <h3>Bukan Sekadar "Atasan", Tapi "Pemimpin Manusia"</h3>
+      <div class="tagline">Seni Memimpin Jiwa</div>
+      <p>Beyond transaksional: interaksi bawahan bukan hanya target tapi motivasi dan kesejahteraan psikologis. <em>Psychological Safety</em> menciptakan lingkungan di mana bawahan berani bicara, berani salah, berani berinovasi. Jadilah coach dan mentor, bukan sekadar supervisor.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Piramida Kebutuhan Bawahan: Keadilan → Dihargai → Aktualisasi Diri
+      </div>
+    </div>
+
+    <!-- S9 -->
+    <div class="slide-card card-accent-c reveal">
+      <div class="slide-num">SLIDE 09</div>
+      <h3>Kompetisi untuk Berkolaborasi, Bukan Menghancurkan</h3>
+      <div class="tagline">Mesin Pendorong Inovasi Kolektif</div>
+      <p>Budaya kompetisi sehat: berlomba memberikan solusi terbaik, bukan menjatuhkan rekan internal. Reward system tidak hanya materi, tapi juga pengakuan publik, otonomi, dan pengembangan diri. Hentikan politisasi dan favoritism.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Co-opetition Matrix: Kompetisi internal → Kemenangan eksternal
+      </div>
+    </div>
+
+    <!-- S10 -->
+    <div class="slide-card card-accent-g reveal">
+      <div class="slide-num">SLIDE 10</div>
+      <h3>Menyulut Api Semangat, Bukan Sekadar Membagi Tugas</h3>
+      <div class="tagline">Dari Rencana Menjadi Realitas</div>
+      <p>Goal setting dengan OKRs (Objectives and Key Results) yang disusun bersama tim — bukan diturunkan begitu saja. Celebrate small wins untuk menjaga momentum. Review berkala untuk course correction, bukan mencari kesalahan.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        OKRs: Objective (Arah) → 3-5 Key Results (Ukuran Pencapaian)
+      </div>
+    </div>
+
+    <!-- S11 -->
+    <div class="slide-card card-accent-t reveal">
+      <div class="slide-num">SLIDE 11</div>
+      <h3>Ukuran Keberhasilan Sejati Adalah Ketika Anda Tidak Dibutuhkan Lagi</h3>
+      <div class="tagline">Warisan Abadi Seorang Pemimpin</div>
+      <p>Transfer knowledge: mendokumentasikan dan membagikan tacit knowledge dan explicit knowledge secara sistematis. Pengkaderan: membangun generasi penerus yang lebih baik. Model 70-20-10 untuk pembelajaran efektif.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        70-20-10: Pengalaman Langsung · Mentoring · Pendidikan Formal
+      </div>
+    </div>
+
+    <!-- S12 -->
+    <div class="slide-card card-accent-p reveal">
+      <div class="slide-num">SLIDE 12</div>
+      <h3>Menjaga Kapal Tetap Tegar Saat Ombak Menerjang</h3>
+      <div class="tagline">Navigasi di Tengah Badai — Risk Management</div>
+      <p>Risk Management Leadership: setiap pemimpin, dari teratas hingga terbawah, adalah risk officer. Identifikasi dini: baca leading indicators sebelum menjadi kerugian. Psikologi risiko: kenali bias overconfidence saat bisnis baik.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Three Lines of Defense: Bisnis Unit → Risk & Compliance → Audit Internal
+      </div>
+    </div>
+
+    <!-- S13 -->
+    <div class="slide-card card-accent-c reveal">
+      <div class="slide-num">SLIDE 13</div>
+      <h3>Memimpin Pasukan Hybrid — Manusia dan AI</h3>
+      <div class="tagline">Human & Machine Synergy</div>
+      <p>AI dalam perbankan bukan menggantikan manusia, tapi <em>augmentasi</em> kemampuan manusia. Credit scoring, deteksi fraud, churn prediction, personalisasi layanan. Pemimpin harus paham kapabilitas dan limitasi AI — jadi <em>smart user</em>, bukan programmer.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        AI Maturity: Assisted → Augmented → Autonomous Intelligence
+      </div>
+    </div>
+
+    <!-- S14 -->
+    <div class="slide-card card-accent-g reveal">
+      <div class="slide-num">SLIDE 14</div>
+      <h3>Kelengkapan Perang di Era Digital</h3>
+      <div class="tagline">Senjata Pemimpin Modern</div>
+      <p>Tech Stack pemimpin modern: Core Banking berbasis cloud, CRM 360°, Data Analytics (Tableau/Power BI), AI/ML Platforms, RegTech, Cybersecurity. Setiap layer dari infrastruktur cloud hingga security & governance.</p>
+      <div class="framework">
+        <strong>Framework</strong>
+        Digital Tech Stack: Cloud → Data → Analytics/AI → Apps → Security
+      </div>
+    </div>
+
+    <!-- S15 -->
+    <div class="slide-card card-accent-p reveal">
+      <div class="slide-num">SLIDE 15</div>
+      <h3>Cetak Biru Kepemimpinan Bank Indonesia 2045</h3>
+      <div class="tagline">Visi Akhir Transformasi</div>
+      <p>Menciptakan bankir Indonesia yang tidak hanya cerdas secara finansial, tetapi juga berkarakter kuat, adaptif, dan berwawasan global. Lima pilar: Humanis-Teknologis · Ekonom-Bangsa · Arsitek Risiko · Katalisator Inovasi · Pembina Generasi.</p>
+      <div class="framework">
+        <strong>Formula</strong>
+        Leadership 2045 = (Integritas + Empati) × (Literasi Digital)^(Keberanian Risiko)
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 PILAR -->
+<section id="pilar">
+  <div class="section-header reveal">
+    <div class="section-tag gold">7 PILAR STRATEGIS</div>
+    <h2 class="section-title">Pilar Bisnis Bank<br>yang <em>Terintegrasi</em></h2>
+    <p class="section-desc">Tujuh pilar yang saling terhubung — kelemahan satu pilar menciptakan tekanan pada semua pilar lainnya. Ekosistem bisnis terkuat dibangun dari integrasi ketujuhnya.</p>
+  </div>
+
+  <div class="pillars-grid">
+    <div class="pillar-card reveal">
+      <div class="pillar-num">01</div>
+      <h3>Ecosystem Bisnis vs Model Bisnis Bank</h3>
+      <p>Jaringan entitas yang saling bergantung: fintech, nasabah korporat, regulator OJK/BI/LPS, mitra strategis, dan data analytics. Bank bergerak dari product pusher ke ecosystem orchestrator.</p>
+      <div class="pillar-result">→ Output: Sustainable Competitive Advantage</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">02</div>
+      <h3>Produk Knowledge vs Target Market & Customer</h3>
+      <p>Penguasaan 4 kategori produk (kredit produktif, konsumtif, dana & investasi, digital) yang diselaraskan dengan 5 segmen nasabah: UMKM, Korporasi, Retail Premium, Agribisnis, Konsumtif.</p>
+      <div class="pillar-result">→ Output: Presisi Matching Produk-Nasabah</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">03</div>
+      <h3>Networking vs Volume Bisnis</h3>
+      <p>Kualitas jaringan berbanding lurus dengan volume bisnis. Elite Network menghasilkan Rp 142M dibanding Weak Network Rp 12M. Strategi: komunitas bisnis, digital networking, referral, thought leadership.</p>
+      <div class="pillar-result">→ Output: Pertumbuhan Portofolio Organik</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">04</div>
+      <h3>KYC / KYE + Psikologi Diri Leader</h3>
+      <p>Know Your Customer (compliance & relasi), Know Your Employee (talent mapping & motivasi), Know Yourself (self-awareness, regulasi emosi, growth mindset). Tiga sisi mata uang yang sama.</p>
+      <div class="pillar-result">→ Output: Integritas Tim & Keputusan Jernih</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">05</div>
+      <h3>Market Segmented vs Target Market</h3>
+      <p>Piramida segmentasi: UHNW (0.1%), HNW (2%), Affluent (8%), Mass Market (35%), Mikro & UMKM (55%). UMKM tumbuh tertinggi +18.5% YoY — peluang terbesar bagi bank dengan ekosistem digital kuat.</p>
+      <div class="pillar-result">→ Output: Akuisisi Presisi, Biaya Rendah</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">06</div>
+      <h3>Proses Bisnis Benar & Efisien + CCE</h3>
+      <p>Alur 6 tahap: Prospecting → Analisis → Structuring → Approval/KYC → Disbursement → Upselling. Diperkuat CCE: Commitment (tanpa syarat), Consistent (melahirkan kepercayaan), Endurance (ketahanan mental).</p>
+      <div class="pillar-result">→ Output: Efisiensi Operasional & Loyalitas</div>
+    </div>
+    <div class="pillar-card reveal">
+      <div class="pillar-num">07</div>
+      <h3>Result: Benefit (CASA), PL & NPL</h3>
+      <p>CASA Growth +18.7% YoY sebagai fondasi Cost of Fund rendah. Performance Loan 92.4% mencerminkan kualitas underwriting. NPL 3.2% di bawah threshold OJK 5% — portofolio sehat dan berkelanjutan.</p>
+      <div class="pillar-result">→ Output: Kinerja Bisnis Terukur & Sehat</div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE 1 -->
+<section class="quote-section reveal">
+  <blockquote>
+    "Ekosistem bisnis terkuat dibangun bukan hanya dari produk dan data, tetapi dari pemimpin yang mengenal diri sendiri, timnya, dan nasabahnya dengan penuh integritas."
+  </blockquote>
+  <div class="quote-attr">— Bpk. Ir. H. Purboyo Sinugroho, MM · Transformative Banking Leadership 2045</div>
+</section>
+
+<!-- PSIKOLOGI LEADERSHIP -->
+<section id="psikologi">
+  <div class="section-header reveal">
+    <div class="section-tag purple">FONDASI PSIKOLOGIS</div>
+    <h2 class="section-title">Psikologi <em>Kepemimpinan</em><br>Berbasis Riset</h2>
+    <p class="section-desc">Fondasi kepemimpinan visioner dibangun di atas landasan psikologis yang kokoh — transformasi individu sebagai titik awal segala inovasi dan keunggulan organisasi.</p>
+  </div>
+
+  <div class="psych-grid">
+    <div class="psych-card reveal">
+      <div class="p-icon">🧠</div>
+      <h3>Self-Awareness (Kesadaran Diri)</h3>
+      <p>Proses introspeksi mendalam memahami nilai-nilai pribadi, motivasi tersembunyi, kekuatan, kelemahan, gaya komunikasi, dan dampak terhadap lingkungan organisasi.</p>
+      <div class="ref">Ref: Self-Awareness Theory, Intrapersonal Competence Framework</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">🎯</div>
+      <h3>MCII — Goal Setting Strategis</h3>
+      <p>Mental Contrasting with Implementation Intentions: visualisasi tujuan ideal + antisipasi hambatan + rencana aksi "jika... maka...". Terbukti meningkatkan pencapaian tujuan secara konsisten.</p>
+      <div class="ref">Ref: MCII Framework (Oettingen & Gollwitzer, meta-analisis)</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">💪</div>
+      <h3>Psychological Resilience</h3>
+      <p>Kapasitas untuk pulih, beradaptasi, dan berkembang dalam menghadapi tekanan, perubahan, dan ketidakpastian. Pemimpin bank yang fasih teknologi cenderung lebih resilient secara psikologis.</p>
+      <div class="ref">Ref: Cognitive Agility, Meta-cognitive Skills — Blueprint 2045</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">👑</div>
+      <h3>Self-Leadership</h3>
+      <p>Proses di mana seorang individu secara mandiri mempengaruhi dirinya sendiri untuk mencapai tujuan, baik secara kognitif maupun perilaku. Fondasi sebelum memimpin orang lain.</p>
+      <div class="ref">Ref: Self-Leadership Interventions, Mindfulness Training</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">🤝</div>
+      <h3>Ethical Leadership & Identity</h3>
+      <p>Kepemimpinan etis memiliki pengaruh positif signifikan terhadap kualitas pelaporan keuangan (β = 0.36, p &lt; 0.05). Pemimpin berintegritas bertindak sebagai mekanisme pengendalian ganda yang efektif.</p>
+      <div class="ref">Ref: 122 profesional akuntansi Indonesia (riset kontekstual)</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">🌱</div>
+      <h3>Growth Mindset & Iceberg Model</h3>
+      <p>90% perilaku tersembunyi di bawah permukaan: nilai, kepercayaan, identitas diri. Pemimpin dengan growth mindset menyambut tantangan dan terinspirasi oleh kritik sebagai data perbaikan.</p>
+      <div class="ref">Ref: Carol Dweck (Mindset, 2006), Iceberg Leadership Model</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">⚡</div>
+      <h3>Emotional Intelligence (EQ)</h3>
+      <p>EQ berkontribusi 67% terhadap kesuksesan kepemimpinan — jauh melampaui IQ dan keahlian teknis. Regulasi emosi, empati strategis, dan integritas diri adalah kompetensi inti yang tidak dapat digantikan AI.</p>
+      <div class="ref">Ref: Daniel Goleman, Emotional Intelligence (1995)</div>
+    </div>
+    <div class="psych-card reveal">
+      <div class="p-icon">🔄</div>
+      <h3>Situational Leadership Adaptif</h3>
+      <p>Gaya leadership efektif bergantung pada tingkat kematangan anggota tim: Directing → Coaching → Supporting → Delegating. Tidak ada satu gaya yang cocok untuk semua orang di semua situasi.</p>
+      <div class="ref">Ref: Hersey & Blanchard (1969), Gallup StrengthsFinder 2.0</div>
+    </div>
+  </div>
+</section>
+
+<!-- CCE -->
+<section id="cce">
+  <div class="section-header reveal">
+    <div class="section-tag">CCE FRAMEWORK</div>
+    <h2 class="section-title">Commitment · Consistent<br><em>Endurance</em></h2>
+    <p class="section-desc">CCE adalah "software" yang menjalankan semua pilar bisnis bank. Tanpa CCE, proses terbaik pun hanya menjadi dokumen yang tersimpan di laci.</p>
+  </div>
+
+  <div class="cce-grid">
+    <div class="cce-card cce-c1 reveal" data-letter="C">
+      <div class="cce-letter">C</div>
+      <div class="cce-word">Commitment</div>
+      <h3>Komitmen Tanpa Syarat</h3>
+      <p>Keputusan mental yang tidak dapat ditawar bahwa hasil akan dicapai apa pun tantangannya. Ownership penuh atas hasil dan proses.</p>
+      <div class="cce-items">
+        <div class="cce-item"><div class="cce-dot"></div>Janji kepada nasabah, tim & institusi ditepati 100%</div>
+        <div class="cce-item"><div class="cce-dot"></div>Zero tolerance pelanggaran integritas</div>
+        <div class="cce-item"><div class="cce-dot"></div>Follow-through pada setiap rencana bisnis</div>
+        <div class="cce-item"><div class="cce-dot"></div>Ownership penuh atas hasil & proses</div>
+      </div>
+    </div>
+    <div class="cce-card cce-c2 reveal" data-letter="C">
+      <div class="cce-letter">C</div>
+      <div class="cce-word">Consistent</div>
+      <h3>Konsistensi Melahirkan Kepercayaan</h3>
+      <p>Kepercayaan dibangun melalui akumulasi tindakan konsisten yang berulang dari waktu ke waktu. Standar layanan sama di semua kondisi.</p>
+      <div class="cce-items">
+        <div class="cce-item"><div class="cce-dot"></div>Standar layanan sama di semua kondisi</div>
+        <div class="cce-item"><div class="cce-dot"></div>Proses terstandar & terdokumentasi</div>
+        <div class="cce-item"><div class="cce-dot"></div>Komunikasi reguler ke tim & nasabah</div>
+        <div class="cce-item"><div class="cce-dot"></div>KPI monitoring tanpa kompromi</div>
+      </div>
+    </div>
+    <div class="cce-card cce-e reveal" data-letter="E">
+      <div class="cce-letter">E</div>
+      <div class="cce-word">Endurance</div>
+      <h3>Ketahanan Mental & Fisik</h3>
+      <p>Kapasitas untuk tetap bergerak maju meskipun menghadapi tekanan, kegagalan, dan ketidakpastian. Angela Duckworth: Grit adalah prediktor kesuksesan terkuat.</p>
+      <div class="cce-items">
+        <div class="cce-item"><div class="cce-dot"></div>Resiliensi saat target sulit tercapai</div>
+        <div class="cce-item"><div class="cce-dot"></div>Mindset jangka panjang, bukan gratifikasi instan</div>
+        <div class="cce-item"><div class="cce-dot"></div>Emotional stamina saat krisis bisnis</div>
+        <div class="cce-item"><div class="cce-dot"></div>Inspirasi tim lewat keteladanan bertahan</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight-box gold" style="margin-top:2rem;">
+    <strong>James Clear, Atomic Habits (2018):</strong> "You do not rise to the level of your goals; you fall to the level of your systems." CCE adalah sistem yang memastikan goals tercapai — bukan melalui motivasi sesaat, tapi melalui konsistensi yang dibangun setiap hari.
+  </div>
+</section>
+
+<!-- KPI METRICS -->
+<section id="result">
+  <div class="section-header reveal">
+    <div class="section-tag gold">RESULT & KPI</div>
+    <h2 class="section-title">Indikator Kinerja<br><em>Kesehatan Bank</em></h2>
+    <p class="section-desc">Hasil akhir yang terukur dari implementasi 7 pilar — CASA growth, kualitas portofolio, dan pengendalian risiko kredit sebagai termometer kesehatan bisnis.</p>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card reveal">
+      <div class="kpi-value">+18.7%</div>
+      <div class="kpi-label">BENEFIT — CASA Growth YoY</div>
+      <div class="kpi-sub">Dana murah yang memperkuat Cost of Fund kompetitif</div>
+    </div>
+    <div class="kpi-card gold-t reveal">
+      <div class="kpi-value">92.4%</div>
+      <div class="kpi-label">PERFORMANCE LOAN (PL)</div>
+      <div class="kpi-sub">Rasio kredit lancar terhadap total portofolio</div>
+    </div>
+    <div class="kpi-card teal-t reveal">
+      <div class="kpi-value">3.2%</div>
+      <div class="kpi-label">NON-PERFORMANCE LOAN (NPL)</div>
+      <div class="kpi-sub">Di bawah threshold OJK 5% — status SEHAT</div>
+    </div>
+  </div>
+
+  <div style="margin-top:1.5rem;">
+    <div class="section-tag" style="margin-bottom:1rem;">KEY RISK METRICS — THRESHOLD OJK</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;">
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(0,212,255,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--cyan);font-weight:700;">< 5%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">NPL Gross</div>
+      </div>
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(255,184,0,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--gold);font-weight:700;">≥ 12%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">CAR (Capital Adequacy Ratio)</div>
+      </div>
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(0,229,204,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--teal);font-weight:700;">78-92%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">LDR (Loan to Deposit Ratio)</div>
+      </div>
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(0,212,255,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--cyan);font-weight:700;">< 85%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">BOPO (Efisiensi Operasional)</div>
+      </div>
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(255,184,0,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--gold);font-weight:700;">4-6%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">NIM (Net Interest Margin)</div>
+      </div>
+      <div style="background:var(--navy2);border-radius:8px;padding:1rem;text-align:center;border:1px solid rgba(0,229,204,0.15);">
+        <div style="font-family:'Space Mono',monospace;font-size:1.2rem;color:var(--teal);font-weight:700;">≥ 100%</div>
+        <div style="font-size:0.72rem;color:var(--gray);margin-top:4px;">LCR (Liquidity Coverage Ratio)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI & DIGITAL -->
+<section id="ai">
+  <div class="section-header reveal">
+    <div class="section-tag">AI & DIGITALISASI</div>
+    <h2 class="section-title">Memimpin <em>Pasukan Hybrid</em><br>Manusia & Kecerdasan Buatan</h2>
+    <p class="section-desc">AI bukan untuk menggantikan manusia, tetapi untuk augmentasi kemampuan manusia. Pemimpin visioner memimpin dengan transparansi dan memastikan AI yang trustworthy.</p>
+  </div>
+
+  <div class="ai-grid">
+    <div>
+      <div class="section-tag" style="margin-bottom:1rem;">AI MATURITY MODEL PERBANKAN</div>
+      <div class="ai-maturity">
+        <div class="ai-level reveal">
+          <div class="ai-level-num">1</div>
+          <div>
+            <h4>Assisted Intelligence</h4>
+            <p>Tools sederhana: otomatisasi laporan, basic chatbot, rule-based scoring. Manusia masih mendominasi semua keputusan.</p>
+          </div>
+        </div>
+        <div class="ai-level reveal">
+          <div class="ai-level-num">2</div>
+          <div>
+            <h4>Augmented Intelligence</h4>
+            <p>Kolaborasi manusia-AI: credit scoring dinamis, fraud detection real-time, personalisasi produk. AI memberikan rekomendasi, manusia memutuskan.</p>
+          </div>
+        </div>
+        <div class="ai-level reveal">
+          <div class="ai-level-num">3</div>
+          <div>
+            <h4>Autonomous Intelligence</h4>
+            <p>Sistem AI berjalan mandiri untuk tugas tertentu: micro-lending otomatis, portfolio rebalancing, regulatory reporting. Manusia pada peran supervisi dan etika.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="highlight-box" style="margin-top:1.5rem;">
+        <strong>BCG & Google Survey (APAC):</strong> Institusi terkemuka dapat mencapai peningkatan pendapatan rata-rata <strong>5.8%</strong> dan penghematan biaya <strong>8.6%</strong> akibat implementasi AI dalam perbankan.
+      </div>
+    </div>
+
+    <div>
+      <div class="section-tag gold" style="margin-bottom:1rem;">OJK AI GOVERNANCE FRAMEWORK</div>
+      <div class="ai-governance">
+        <div class="gov-card reveal">
+          <h4>⚖️ Keandalan (Reliability)</h4>
+          <p>AI harus dapat diandalkan dan konsisten dalam memberikan hasil yang akurat, stabil, dan dapat direproduksi di berbagai kondisi operasional.</p>
+        </div>
+        <div class="gov-card reveal">
+          <h4>🎯 Akuntabilitas (Accountability)</h4>
+          <p>Bank tetap bertanggung jawab penuh atas semua hasil dan keputusan yang dihasilkan oleh sistem AI — tidak bisa "menyalahkan algoritma".</p>
+        </div>
+        <div class="gov-card reveal">
+          <h4>👁️ Pengawasan Manusia (Human Oversight)</h4>
+          <p>AI harus memperkuat, bukan menggantikan, keputusan manusia. Mekanisme pengawasan manusia wajib ada untuk keputusan-keputusan strategis dan berisiko tinggi.</p>
+        </div>
+        <div class="gov-card reveal">
+          <h4>🔐 Privasi & Keamanan Data</h4>
+          <p>UU PDP dan SEOJK No. 14/2025 mewajibkan bank untuk memastikan praktik pengumpulan dan penggunaan data nasabah yang legal sekaligus etis.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TALENT DRIVER -->
+<section id="talent">
+  <div class="section-header reveal">
+    <div class="section-tag purple">TALENT & DRIVER</div>
+    <h2 class="section-title">4 Tipe Talent Driver<br><em>dalam Perbankan</em></h2>
+    <p class="section-desc">Kenali profil talent tim Anda — adaptasikan gaya leadership untuk menghasilkan performa optimal. Tidak ada satu pendekatan yang cocok untuk semua tipe talent.</p>
+  </div>
+
+  <div class="talent-grid">
+    <div class="talent-card reveal" style="border-top:3px solid var(--gold);">
+      <div class="talent-emoji">🚀</div>
+      <h3 style="color:var(--gold);">ACHIEVER</h3>
+      <div class="desc">Berorientasi target, kompetitif, energi tinggi, tidak pernah puas dengan hasil yang sudah ada. Selalu ingin lebih, lebih cepat, lebih besar.</div>
+      <div class="drive-box" style="background:rgba(255,184,0,0.07);border:1px solid rgba(255,184,0,0.2);">
+        <div class="drive-label" style="color:var(--gold);">💬 Cara Men-Drive</div>
+        Beri target ambisius, dashboard kinerja real-time, public recognition, dan kompetisi sehat yang terukur transparan.
+      </div>
+    </div>
+    <div class="talent-card reveal" style="border-top:3px solid var(--cyan);">
+      <div class="talent-emoji">🤝</div>
+      <h3 style="color:var(--cyan);">RELATOR</h3>
+      <div class="desc">Membangun relasi dalam, loyal, empatik, fokus pada kepercayaan jangka panjang. Kekuatan terbesar dalam mempertahankan nasabah dan kohesi tim.</div>
+      <div class="drive-box" style="background:rgba(0,212,255,0.07);border:1px solid rgba(0,212,255,0.2);">
+        <div class="drive-label" style="color:var(--cyan);">💬 Cara Men-Drive</div>
+        Bangun kepercayaan & kolaborasi — bukan kompetisi internal. Libatkan dalam mentoring junior dan proyek lintas tim.
+      </div>
+    </div>
+    <div class="talent-card reveal" style="border-top:3px solid var(--teal);">
+      <div class="talent-emoji">📊</div>
+      <h3 style="color:var(--teal);">ANALYST</h3>
+      <div class="desc">Data-driven, detail, sistematis, hati-hati dalam keputusan. Kekuatan terbesar dalam pengelolaan risiko, analisis kredit, dan validasi strategi.</div>
+      <div class="drive-box" style="background:rgba(0,229,204,0.07);border:1px solid rgba(0,229,204,0.2);">
+        <div class="drive-label" style="color:var(--teal);">💬 Cara Men-Drive</div>
+        Berikan data akurat dan waktu untuk analisis. Jelaskan logika di balik kebijakan, bukan hanya instruksi tanpa reasoning.
+      </div>
+    </div>
+    <div class="talent-card reveal" style="border-top:3px solid #a78bfa;">
+      <div class="talent-emoji">💡</div>
+      <h3 style="color:#a78bfa;">CREATOR</h3>
+      <div class="desc">Inovatif, problem solver, tidak suka rutinitas, memiliki banyak ide segar. Kekuatan terbesar dalam inovasi produk dan pemecahan masalah non-konvensional.</div>
+      <div class="drive-box" style="background:rgba(123,94,167,0.07);border:1px solid rgba(123,94,167,0.2);">
+        <div class="drive-label" style="color:#a78bfa;">💬 Cara Men-Drive</div>
+        Beri kebebasan bereksperimen, proyek innovation, dan izinkan trial-and-error dalam koridor yang aman.
+      </div>
+    </div>
+  </div>
+
+  <div class="highlight-box purple" style="margin-top:2rem;">
+    <strong>Gallup StrengthsFinder 2.0 (Tom Rath, 2007):</strong> "The most effective teams are those where each person plays to their strengths and minimizes their weaknesses." Tim ideal dalam perbankan: ACHIEVER (drive target) + RELATOR (jaga nasabah) + ANALYST (kelola risiko) + CREATOR (inovasi produk).
+  </div>
+</section>
+
+<!-- BLUEPRINT 2045 -->
+<section id="blueprint">
+  <div class="section-header reveal">
+    <div class="section-tag gold">GRAND BLUEPRINT</div>
+    <h2 class="section-title">Cetak Biru Kepemimpinan<br><em>Indonesia Emas 2045</em></h2>
+    <p class="section-desc">Blueprint ini bukan milik satu bank — ia milik industri perbankan Indonesia. Pemimpin bank 2045 adalah arsitek masa depan bangsa, bukan hanya eksekutif keuangan.</p>
+  </div>
+
+  <div class="blueprint-grid">
+    <div class="blueprint-pillars">
+      <div class="bp-pillar reveal">
+        <div class="bp-icon" style="background:rgba(0,212,255,0.1);">🤖</div>
+        <div>
+          <h4>Humanis-Teknologis</h4>
+          <p>Pemimpin yang paham teknologi tetapi tetap mengutamakan nilai-nilai kemanusiaan dan etika. AI digunakan untuk augmentasi, bukan dehumanisasi layanan perbankan.</p>
+        </div>
+      </div>
+      <div class="bp-pillar reveal">
+        <div class="bp-icon" style="background:rgba(255,184,0,0.1);">🏛️</div>
+        <div>
+          <h4>Ekonom-Bangsa</h4>
+          <p>Pemimpin yang mampu membaca arah ekonomi nasional dan berkontribusi pada kemandirian bangsa. Bank Mandiri mendanai proyek strategis nasional sebagai agen pembangunan.</p>
+        </div>
+      </div>
+      <div class="bp-pillar reveal">
+        <div class="bp-icon" style="background:rgba(0,229,204,0.1);">⚖️</div>
+        <div>
+          <h4>Arsitek Risiko</h4>
+          <p>Pemimpin yang merancang struktur bisnis tahan banting terhadap krisis apapun: geopolitik global, transisi hijau, revolusi AI. Membangun kapabilitas dinamis yang adaptif.</p>
+        </div>
+      </div>
+      <div class="bp-pillar reveal">
+        <div class="bp-icon" style="background:rgba(123,94,167,0.1);">⚡</div>
+        <div>
+          <h4>Katalisator Inovasi</h4>
+          <p>Pemimpin yang memicu lahirnya solusi-solusi baru untuk inklusi keuangan dan kemakmuran. Indonesia masih menghadapi tantangan literasi keuangan — ini adalah peluang pasar masif.</p>
+        </div>
+      </div>
+      <div class="bp-pillar reveal">
+        <div class="bp-icon" style="background:rgba(255,184,0,0.1);">🌱</div>
+        <div>
+          <h4>Pembina Generasi</h4>
+          <p>Pemimpin yang fokus pada kaderisasi dan transfer knowledge sebagai warisan abadi. "Ukuran keberhasilan sejati adalah ketika Anda tidak dibutuhkan lagi."</p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="blueprint-formula reveal">
+        <div class="formula-label">RUMUS KEPEMIMPINAN 2045</div>
+        <div class="formula">
+          Leadership 2045 =<br>
+          <span>(Integritas + Empati)</span><br>
+          × (Literasi Digital & Data)<br>
+          ^ <span>(Keberanian Risiko Terukur)</span>
+        </div>
+
+        <div class="scenario-list">
+          <div class="section-tag" style="margin-bottom:1rem;">SKENARIO 2035-2045</div>
+          <div class="scenario">
+            <h5>🌿 Transisi Hijau Lancar</h5>
+            <p>Indonesia menjadi pusat ekonomi hijau. Bank dengan kapabilitas sustainable finance dan portofolio terdiversifikasi akan menjadi pemenang.</p>
+          </div>
+          <div class="scenario" style="border-left-color:var(--gold);">
+            <h5 style="color:var(--gold);">🌐 Ketegangan Geopolitik</h5>
+            <p>Ketahanan finansial, risk management superior, dan fokus pasar domestik menjadi kunci. Leadership berbasis stabilitas sangat dihargai.</p>
+          </div>
+          <div class="scenario" style="border-left-color:#a78bfa;">
+            <h5 style="color:#a78bfa;">🤖 Revolusi AI General</h5>
+            <p>Peran manusia bergeser ke supervisi, etika, dan hubungan kompleks. Bank yang menyiapkan talenta bekerja dengan AI akan unggul.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTION PLAN -->
+<section id="action">
+  <div class="section-header reveal">
+    <div class="section-tag">ACTION PLAN</div>
+    <h2 class="section-title"><em>12 Bulan</em> Menuju<br>Transformasi Nyata</h2>
+    <p class="section-desc">Rencana aksi yang spesifik, terukur, dan berbatas waktu — jembatan antara pemahaman teoretis dengan aplikasi praktis dalam pekerjaan sehari-hari.</p>
+  </div>
+
+  <div class="action-timeline">
+    <div class="action-item reveal">
+      <div class="action-dot"></div>
+      <div class="action-period">BULAN 1-3</div>
+      <h4>Identifikasi & Edukasi Ekosistem</h4>
+      <p>Membangun fondasi pemahaman ekosistem bisnis dan melakukan self-assessment 7 pilar.</p>
+      <div class="action-items-list">
+        <div class="action-bullet">Pemetaan ekosistem: identifikasi 3-5 sektor non-bank dengan interaksi tertinggi dengan nasabah Anda</div>
+        <div class="action-bullet">Self-assessment 7 pilar menggunakan scoring rubric 1-10 untuk setiap pilar</div>
+        <div class="action-bullet">Sesi "Ekosistem 101" untuk jajaran direksi dan divisi terkait</div>
+        <div class="action-bullet">Mulai rutinitas refleksi mingguan (journaling) dan feedback 360°</div>
+      </div>
+    </div>
+
+    <div class="action-item reveal">
+      <div class="action-dot" style="border-color:var(--gold);"></div>
+      <div class="action-period" style="color:var(--gold);">BULAN 4-6</div>
+      <h4>Pilot Project & Talent Mapping</h4>
+      <p>Implementasi pilot kolaborasi dan pemetaan talent tim secara menyeluruh.</p>
+      <div class="action-items-list">
+        <div class="action-bullet">Pilih satu mitra potensial dari sektor prioritas — rancang proof of concept integrasi layanan</div>
+        <div class="action-bullet">Lakukan talent mapping tim menggunakan framework 4 tipe talent (Achiever/Relator/Analyst/Creator)</div>
+        <div class="action-bullet">Sesi 1-on-1 dengan setiap anggota tim: "Apa yang paling memotivasi Anda?"</div>
+        <div class="action-bullet">Adaptasikan gaya leadership sesuai profil talent masing-masing anggota tim</div>
+      </div>
+    </div>
+
+    <div class="action-item reveal">
+      <div class="action-dot" style="border-color:var(--teal);"></div>
+      <div class="action-period" style="color:var(--teal);">BULAN 7-9</div>
+      <h4>Evaluasi & Penguatan Kapabilitas Digital</h4>
+      <p>Evaluasi hasil pilot dan mulai membangun literasi AI serta kapabilitas teknologi tim.</p>
+      <div class="action-items-list">
+        <div class="action-bullet">Evaluasi pilot ekosistem: apakah meningkatkan engagement dan fee-based income?</div>
+        <div class="action-bullet">Perkuat tim IT untuk API Management dan arsitektur cloud</div>
+        <div class="action-bullet">Pimpin diskusi di tingkat direksi tentang adopsi AI dan pembentukan komite AI</div>
+        <div class="action-bullet">Workshop CCE bulanan berbasis studi kasus nyata dari portofolio bisnis cabang</div>
+      </div>
+    </div>
+
+    <div class="action-item reveal">
+      <div class="action-dot" style="border-color:#a78bfa;"></div>
+      <div class="action-period" style="color:#a78bfa;">BULAN 10-12</div>
+      <h4>Scaling, Pengkaderan & Legacy Building</h4>
+      <p>Replikasi model yang berhasil dan membangun jalur pengkaderan pemimpin generasi berikutnya.</p>
+      <div class="action-items-list">
+        <div class="action-bullet">Jika pilot sukses: buat model replikasi untuk mitra lain dan identifikasi "Ekosistem Champion"</div>
+        <div class="action-bullet">Bangun program mentorship formal dengan jalur karier yang jelas untuk calon pemimpin</div>
+        <div class="action-bullet">Integrasikan prinsip 7 pilar ke dalam sistem performance appraisal yang baru</div>
+        <div class="action-bullet">Review 12 bulan: di mana saya sekarang? Komitmen apa untuk 12 bulan berikutnya?</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE 2 -->
+<section class="quote-section reveal">
+  <blockquote>
+    "Kepemimpinan yang paling tahan banting didasarkan pada prinsip-prinsip yang timeless: integritas, adaptasi, dan fokus pada manusia."
+  </blockquote>
+  <div class="quote-attr">— Blueprint Kepemimpinan Perbankan 2045 · Transformative Banking Leadership</div>
+</section>
+
+<!-- REFERENSI -->
+<section id="referensi">
+  <div class="section-header reveal">
+    <div class="section-tag">REFERENSI AKADEMIK & INDUSTRI</div>
+    <h2 class="section-title">Sumber <em>Terpercaya</em></h2>
+    <p class="section-desc">Seluruh konten dalam website ini berlandaskan pada referensi akademik internasional, regulasi OJK, dan studi kontekstual perbankan Indonesia.</p>
+  </div>
+
+  <div class="ref-grid">
+    <div class="ref-card reveal">
+      <div class="ref-num">01 — REGULASI</div>
+      <h4>Basel III Framework (BIS, 2011)</h4>
+      <p>A Global Regulatory Framework for More Resilient Banks and Banking Systems</p>
+      <span class="ref-tag">Manajemen Risiko</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">02 — REGULASI</div>
+      <h4>OJK POJK No.18/POJK.03/2016</h4>
+      <p>Penerapan Manajemen Risiko bagi Bank Umum. Regulasi pilar manajemen risiko Indonesia.</p>
+      <span class="ref-tag">Regulasi Indonesia</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">03 — DATA</div>
+      <h4>OJK Statistik Perbankan Indonesia Q3 2024</h4>
+      <p>Data pertumbuhan kredit, NPL, CASA, dan indikator kesehatan perbankan nasional.</p>
+      <span class="ref-tag">Data Industri</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">04 — PSIKOLOGI</div>
+      <h4>Daniel Goleman — Emotional Intelligence (1995)</h4>
+      <p>EQ berkontribusi 67% terhadap kesuksesan kepemimpinan. Fondasi psikologi leadership.</p>
+      <span class="ref-tag">Psikologi</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">05 — TALENT</div>
+      <h4>Tom Rath — StrengthsFinder 2.0 (Gallup, 2007)</h4>
+      <p>Framework 4 tipe talent driver: Achiever, Relator, Analyst, Creator untuk perbankan.</p>
+      <span class="ref-tag">Talent Management</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">06 — STRATEGI</div>
+      <h4>McKinsey & Company — The New Banking Playbook (2024)</h4>
+      <p>Bank yang mengimplementasikan personalisasi berbasis data meningkatkan revenue per nasabah 15-20%.</p>
+      <span class="ref-tag">Strategi Bisnis</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">07 — MARKETING</div>
+      <h4>Kotler & Keller — Marketing Management, 15th Ed. (2016)</h4>
+      <p>STP Model dan prinsip product knowledge sebagai value creation untuk segmen nasabah.</p>
+      <span class="ref-tag">Market Strategy</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">08 — KETAHANAN</div>
+      <h4>Angela Duckworth — Grit (2016)</h4>
+      <p>Passion dan perseverance (grit) adalah prediktor kesuksesan jangka panjang yang paling kuat.</p>
+      <span class="ref-tag">CCE Framework</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">09 — PSIKOLOGI</div>
+      <h4>Carol Dweck — Mindset: The New Psychology of Success (2006)</h4>
+      <p>Growth mindset vs Fixed mindset: failure = data untuk berkembang, bukan ancaman identitas.</p>
+      <span class="ref-tag">Behavior & Control</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">10 — LEADERSHIP</div>
+      <h4>Kouzes & Posner — The Leadership Challenge, 6th Ed. (2017)</h4>
+      <p>Lima praktik kepemimpinan teladan: Model the Way, Inspire Vision, Challenge, Enable, Encourage.</p>
+      <span class="ref-tag">Leadership Umum</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">11 — AI</div>
+      <h4>BCG & Google — AI in APAC Banking Survey (2024)</h4>
+      <p>Peningkatan pendapatan 5.8% dan penghematan biaya 8.6% dari implementasi AI perbankan.</p>
+      <span class="ref-tag">AI & Digital</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">12 — GOVERNANCE</div>
+      <h4>Deloitte-OJK — Trustworthy AI Framework</h4>
+      <p>Enam building blocks: Kebijakan AI, Standar Siklus Hidup, Pengukuran Risiko, Human Oversight.</p>
+      <span class="ref-tag">AI Governance</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">13 — PSIKOLOGI GOAL</div>
+      <h4>MCII Framework (Oettingen & Gollwitzer)</h4>
+      <p>Mental Contrasting with Implementation Intentions: strategi pengaturan diri yang terbukti efektif dalam meta-analisis untuk meningkatkan pencapaian tujuan kepemimpinan.</p>
+      <span class="ref-tag">Blueprint 2045</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">14 — RISET LOKAL</div>
+      <h4>Studi Kontekstual Perbankan Indonesia</h4>
+      <p>Kepemimpinan etis: β = 0.36, p &lt; 0.05 terhadap kualitas pelaporan keuangan. 122 profesional akuntansi Indonesia.</p>
+      <span class="ref-tag">Konteks Indonesia</span>
+    </div>
+    <div class="ref-card reveal">
+      <div class="ref-num">15 — HABITS</div>
+      <h4>James Clear — Atomic Habits (2018)</h4>
+      <p>"You do not rise to the level of your goals; you fall to the level of your systems." Fondasi CCE.</p>
+      <span class="ref-tag">CCE Framework</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">Transformative Banking<br>Leadership 2045</div>
+      <p class="sub" style="margin-top:0.75rem;">Program Pengembangan Kepemimpinan Eksekutif Perbankan Indonesia — Mencetak pemimpin bank yang mampu mengorkestrasi ekonomi nasional di era digital menuju Indonesia Emas 2045.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <h5>Materi Utama</h5>
+        <a href="#slides">15 Slide Inti</a>
+        <a href="#pilar">7 Pilar Strategis</a>
+        <a href="#psikologi">Psikologi Leadership</a>
+        <a href="#cce">CCE Framework</a>
+      </div>
+      <div class="footer-col">
+        <h5>Topik Lanjutan</h5>
+        <a href="#ai">AI & Digitalisasi</a>
+        <a href="#talent">Talent Driver</a>
+        <a href="#blueprint">Blueprint 2045</a>
+        <a href="#action">Action Plan</a>
+      </div>
+      <div class="footer-col">
+        <h5>Sumber & Informasi</h5>
+        <a href="#referensi">Referensi Akademik</a>
+        <a href="#result">KPI & Metrics</a>
+        <a href="#hero">Tentang Presentasi</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Transformative Banking Leadership 2045. Seluruh hak cipta dilindungi.</p>
+    <div class="author">Disusun oleh: Ir. H. Purboyo Sinugroho, MM</div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 60);
+    }
+  });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+
+// Back to top
+window.addEventListener('scroll', () => {
+  document.getElementById('btt').classList.toggle('show', window.scrollY > 500);
+});
+
+// Mobile menu
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  if (links.style.display === 'flex') {
+    links.style.display = 'none';
+  } else {
+    links.style.display = 'flex';
+    links.style.flexDirection = 'column';
+    links.style.position = 'absolute';
+    links.style.top = '64px';
+    links.style.left = '0';
+    links.style.right = '0';
+    links.style.background = 'rgba(10,15,30,0.98)';
+    links.style.padding = '1rem 2rem 1.5rem';
+    links.style.borderBottom = '1px solid rgba(0,212,255,0.15)';
+    links.style.zIndex = '99';
+  }
+}
+
+// Close mobile menu on link click
+document.querySelectorAll('.nav-links a').forEach(a => {
+  a.addEventListener('click', () => {
+    const links = document.querySelector('.nav-links');
+    links.style.display = 'none';
+  });
+});
+</script>
+</body>
+</html>
